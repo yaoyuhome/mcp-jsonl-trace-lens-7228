@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-jsonl-trace-lens-7228"
+version = "0.1.0"
+description = "Zero-dependency CLI and stdio MCP server for streaming, filtering, aggregating token/latency stats, and isolating error spans across large JSONL AI agent transcripts."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Open Source Contributors" }
+]
+keywords = ["mcp", "jsonl", "agent", "observability", "tracing", "llm", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Logging",
+    "Topic :: Software Development :: Debuggers",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://opencollective.com/opensource"
+Funding = "https://opencollective.com/opensource"
+
+[project.scripts]
+mcp-jsonl-trace-lens = "server:main"
+jsonl-trace-lens = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
